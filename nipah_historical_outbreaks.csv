@@ -1,0 +1,11 @@
+Year,Location,Country,Confirmed_Cases,Deaths,Fatality_Rate,Source
+2001,"Siliguri, West Bengal",India,66,45,68,WHO/Kaggle
+2007,"Nadia, West Bengal",India,5,5,100,WHO/Kaggle
+2001,Meherpur,Bangladesh,13,9,69,WHO/Kaggle
+2003,Naogaon,Bangladesh,12,8,66,WHO/Kaggle
+2004,Faridpur,Bangladesh,35,27,77,WHO/Kaggle
+2018,Kerala (Kozhikode),India,19,17,89,WHO/Kaggle
+2019,Kerala (Kochi),India,1,0,0,WHO/Kaggle
+2021,Kerala (Kozhikode),India,1,1,100,WHO/Kaggle
+2023,Kerala (Kozhikode),India,6,2,33.3,WHO/Kaggle
+2026,"Barasat, West Bengal",India,2,0,0,WHO/Kaggle
